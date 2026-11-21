@@ -1779,3 +1779,7 @@ export const timelapse = s('3fxq7kqyWO8', {
 export const good4me = s('_VfBtNcatEA', {
   l: 'instrumental edm', i: 6,
 });
+
+export const katamari = s('YfXpNIQbdjo', {
+  l: 'instrumental edm', i: 8, s: 4, g: 2,
+});
