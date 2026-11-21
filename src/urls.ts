@@ -1783,3 +1783,6 @@ export const good4me = s('_VfBtNcatEA', {
 export const katamari = s('YfXpNIQbdjo', {
   l: 'instrumental edm', i: 8, s: 4, g: 2,
 });
+export const attackingVertical = s('uKIFNfmYcFI', {
+  l: 'instrumental edm', i: 6,
+});
