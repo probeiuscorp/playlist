@@ -5,7 +5,7 @@ export const imJustYourProblem = s('mqjC3ZXPe-Q', {
   s: 6,
 });
 export const slowDanceWithYou = s('qZEQsUf2Ulk', {
-  l: 'voice ff adventure-time video-lite',
+  l: 'voice ff adventure-time video-lite favorite',
   s: 6, i: -4,
 });
 export const wokeUp = s('oCF-fK_jV30', {
@@ -1456,7 +1456,7 @@ export const foxtonLock = s('OgvksB59bHs', {
   i: -3, g: 2,
 });
 export const op16 = s('ilc4dKzYUPY', {
-  l: 'instrumental civ5 concerto',
+  l: 'instrumental civ5 concerto favorite',
   i: -5,
 });
 export const panisAngelicus = s('JLjo-eJS3uw', {
@@ -1615,7 +1615,7 @@ export const laszloHome = s('kPveq0RmjNU', {
   l: 'voice edm', i: 6,
 });
 export const littleTooClose = s('CQFGAmiWQmg', {
-  l: 'voice edm f', i: 6,
+  l: 'voice edm f favorite', i: 6,
 });
 export const hangUp = s('KZD-zUQ1JEs', {
   l: 'voice edm', i: 6,
@@ -1660,13 +1660,13 @@ export const imHere = s('xG8--_OOWE0', {
   l: 'voice edm', i: 6,
 });
 export const differentStory = s('zo7a_yK_rtw', {
-  l: 'voice edm f', i: 6,
+  l: 'voice edm f favorite', i: 6,
 });
 export const setMeFree = s('XvEtJ6zbzyw', {
   l: 'voice edm f', i: 6,
 });
 export const makeItThere = s('Nc6MDm89By0', {
-  l: 'voice edm f', i: 6,
+  l: 'voice edm f favorite', i: 6,
 });
 export const whereMyHeartIs = s('0FH_j2Mg5IQ', {
   l: 'voice edm f', i: 6,

@@ -21,6 +21,7 @@ collective-soul[rock] fleetwood-mac[rock] crane-wives[folk] crane-wives[f] adele
 rock pop disco 2010s emo
 liz
 ncs[edm]
+favorite
 `;
 export const labels = labels1 + labels2;
 export const labelsSet = new Set(labels.split(/[\s\[\]]+/).filter(Boolean));
